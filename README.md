@@ -18,7 +18,7 @@
 - [AudioKit DrumPad Playground](https://github.com/AudioKit/DrumPadPlayground) - [![GitHub Stars](https://img.shields.io/github/stars/AudioKit/DrumPadPlayground?style=flat&logo=github)]([https://github.com/atareao/cpu-g](https://github.com/AudioKit/DrumPadPlayground))
 - [CPU-G](https://github.com/atareao/cpu-g) — [![GitHub Stars](https://img.shields.io/github/stars/atareao/cpu-g?style=flat&logo=github)](https://github.com/atareao/cpu-g)
 
-## Gitlab open source contributions.
+## External open source contributions.
 - [Gnome System Monitor](https://gitlab.gnome.org/GNOME/gnome-system-monitor)
 
 ## GitHub stats.
