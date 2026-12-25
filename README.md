@@ -3,7 +3,7 @@
 <img alighn="center" alt="Banner" width="100%" src="https://github.com/WMRamadan/wmramadan/blob/main/images/server_slim_banner.jpg" />
 
 ## About me.
-My expertise primarily lies in running and managing cloud-native applications across cloud and on-premises infrastructure. I also contribute to a lot of open source projects.
+I contribute to a lot of open source projects.
 
 ## Fun facts.
 - The Hurd kernel was the GNU Project’s original kernel, meant to create a fully free Unix-like OS (GNU OS), but due to slow progress Linux became the official GNU kernel creating GNU/Linux.
