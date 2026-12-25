@@ -2,8 +2,10 @@
 
 <img alighn="center" alt="Banner" width="100%" src="https://github.com/WMRamadan/wmramadan/blob/main/images/server_slim_banner.jpg" />
 
-## Here are some fun facts.
+## About me.
+My expertise primarily lies in running and managing cloud-native applications across cloud and on-premises infrastructure. I also contribute to a lot of open source projects.
 
+## Fun facts.
 - The Hurd kernel was the GNU Project’s original kernel, meant to create a fully free Unix-like OS (GNU OS), but due to slow progress Linux became the official GNU kernel creating GNU/Linux.
 - In 2005, the Linux kernel was using a proprietary distributed version control system called BitKeeper. After a dispute over BitKeeper's licensing, the Linux kernel project needed a replacement. So Linus Torvalds decided to build one and git was born.
 - Docker began as technology inside a company called dotCloud, which was their PaaS product. Eventually Docker became the name of both the technology and the company which became vastly more famous than dotCloud itself.
